@@ -24,10 +24,23 @@ React-Date-Picker's architecture is now rebuilt from the ground up. React-Date-P
 
 If you wish to use just the calendar, check out [React-Calendar](https://github.com/wojtekmaj/react-calendar). It's the calendar used internally in React-Date-Picker. By splitting the architecture I believe I can keep components more generic and because of that, more useful for the community.
 
+## moment.js
+
+If you used moment.js only for React-Date-Picker 5.0, you can safely remove it. React-Date-Picker relies only on native ECMAScript functionalities.
+
 ## Where are all the components like MonthView, YearView, and DecadeView?
 
 React-Date-Picker is just responsible for creating an interactive date input field. It uses [React-Calendar](https://github.com/wojtekmaj/react-calendar) to provide users with calendar UI after they focus on date input field. You will find them there!
 
-## Date range
+## How do I highlight weekends?
+
+Tiles for Saturday and Sunday have their own className, `react-calendar__month-view__days__day--weekend`. If you want them highlighted, just apply styles of your choice to this class.
+
+Alternatively, you can use `tileClassName` function to pass custom class for weekend dates:
+
+```
+tileClassName={({ date, view }) => view === 'month' && (date.getDay() === 0 || date.getDay() === 6) ? 'weekend' : null}
+
+## How do I choose date ranges?
 
 Unfortunately, React-Date-Picker does not support choosing date ranges in one component. This is my #1 priority when I'll have a sufficient amount of time for implementing this.
