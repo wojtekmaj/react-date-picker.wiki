@@ -32,9 +32,13 @@ If you used moment.js only for React-Date-Picker 5.0, you can safely remove it. 
 
 React-Date-Picker is just responsible for creating an interactive date input field. It uses [React-Calendar](https://github.com/wojtekmaj/react-calendar) to provide users with calendar UI after they focus on date input field. You will find them there!
 
+## Where is Clock component?
+
+Clock is now reborn in a separate package as [React-Clock](https://github.com/wojtekmaj/react-clock). In the near future, React-Date-Picker will use it for time picking.
+
 ## How do I highlight weekends?
 
-Tiles for Saturday and Sunday have their own className, `react-calendar__month-view__days__day--weekend`. If you want them highlighted, just apply styles of your choice to this class.
+Tiles for Saturday and Sunday have their own class, `react-calendar__month-view__days__day--weekend`. If you want them highlighted, just apply styles of your choice to this class.
 
 Alternatively, you can use `tileClassName` function to pass custom class for weekend dates:
 
@@ -45,6 +49,8 @@ tileClassName={({ date, view }) =>
     null
 }
 ```
+
+Similarly, you can highlight today's date, too, of course.
 
 ## How do I choose date ranges?
 
