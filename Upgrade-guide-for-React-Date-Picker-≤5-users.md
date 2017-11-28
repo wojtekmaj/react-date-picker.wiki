@@ -39,7 +39,12 @@ Tiles for Saturday and Sunday have their own className, `react-calendar__month-v
 Alternatively, you can use `tileClassName` function to pass custom class for weekend dates:
 
 ```
-tileClassName={({ date, view }) => view === 'month' && (date.getDay() === 0 || date.getDay() === 6) ? 'weekend' : null}
+tileClassName={({ date, view }) =>
+  view === 'month' && (date.getDay() === 0 || date.getDay() === 6) ?
+    'weekend' : 
+    null
+}
+```
 
 ## How do I choose date ranges?
 
