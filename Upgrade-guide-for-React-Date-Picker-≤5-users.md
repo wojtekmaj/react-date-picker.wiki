@@ -1,4 +1,4 @@
-React-Date-Picker 6.0 comes with entirely different architecture, but for most use cases, upgrading should be fairly easy. Benefits from upgrading are substantial - React-Date-Picker 2.0 is built on modern web technologies and does not need dependencies like moment.js.
+React-Date-Picker 6.0 comes with entirely different architecture, but for most use cases, upgrading should be fairly easy. Benefits from upgrading are substantial - React-Date-Picker 6.0 is built on modern web technologies and does not need dependencies like moment.js.
 
 ## tl;dr, just give me a working component
 
@@ -18,6 +18,16 @@ If you used React-Date-Picker simply for picking dates inside a form, you can up
 * Don't pass `dateFormat` prop. Date format is now automatically determined based on `locale` prop. For example, setting it to `en-US` will set the date format to `MM/DD/YYYY`.
 * Don't pass `weekStartDay` prop. Week start day is now automatically determined based on `locale` prop. If you wish to forcibly change it anyway, set `calendarType` to `US` or `ISO 8601`, depending on which calendar you would like to have displayed.
 
+## Architecture
+
+React-Date-Picker's architecture is now rebuilt from the ground up. React-Date-Picker now provides you with just one component: DatePicker. This is a counterpart of DateField component in React-Date-Picker 5.
+
+If you wish to use just the calendar, check out [React-Calendar](https://github.com/wojtekmaj/react-calendar). It's the calendar used internally in React-Date-Picker. By splitting the architecture I believe I can keep components more generic and because of that, more useful for the community.
+
 ## Where are all the components like MonthView, YearView, and DecadeView?
 
 React-Date-Picker is just responsible for creating an interactive date input field. It uses [React-Calendar](https://github.com/wojtekmaj/react-calendar) to provide users with calendar UI after they focus on date input field. You will find them there!
+
+## Date range
+
+Unfortunately, React-Date-Picker does not support choosing date ranges in one component. This is my #1 priority when I'll have a sufficient amount of time for implementing this.
