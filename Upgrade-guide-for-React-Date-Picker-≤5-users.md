@@ -16,6 +16,7 @@ If you used React-Date-Picker simply for picking dates inside a form, you can up
     * If you need a moment.js date, just write `const dateMoment = moment(date)`.
     * If you need a timestamp, just write `const timestamp = date.getTime()`.
 * Don't pass `dateFormat` prop. Date format is now automatically determined based on `locale` prop. For example, setting it to `en-US` will set the date format to `MM/DD/YYYY`.
+* Don't pass `weekStartDay` prop. Week start day is now automatically determined based on `locale` prop. If you wish to forcibly change it anyway, set `calendarType` to `US` or `ISO 8601`, depending on which calendar you would like to have displayed.
 
 ## Where are all the components like MonthView, YearView, and DecadeView?
 
