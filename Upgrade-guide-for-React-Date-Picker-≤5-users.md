@@ -34,7 +34,7 @@ React-Date-Picker is just responsible for creating an interactive date input fie
 
 ## Where is Clock component?
 
-Clock is now reborn in a separate package as [React-Clock](https://github.com/wojtekmaj/react-clock). In the near future, React-Date-Picker will use it for time picking.
+Clock is now reborn in a separate package as [React-Clock](https://github.com/wojtekmaj/react-clock). It is used for time picking by [React-Time-Picker](https://github.com/wojtekmaj/react-time-picker).
 
 ## How do I highlight weekends?
 
