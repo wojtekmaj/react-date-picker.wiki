@@ -8,6 +8,6 @@ Class names were updated to make it clear what is their purpose.
 |------------------|------------------------|--------|
 |`react-date-picker__button`|`react-date-picker__wrapper`|A `<div />` element wrapping all input groups, calendar button and clear button.|
 |`react-date-picker__button__input`|`react-date-picker__inputGroup`|A `<div />` element wrapping all inputs.|
-|`react-date-picker__button__input__input`|`react-date-picker__inputGroup__input`|A `<div />` element wrapping a single input and a leading zero, if enabled.|
+|`react-date-picker__button__input__input`|`react-date-picker__inputGroup__input`|A `<input />` element for picking day, month or a year.|
 |`react-date-picker__button__input__divider`|`react-date-picker__inputGroup__divider`|A `<div />` element wrapping a divider between two inputs, usually `.`.|
 |`react-date-picker__button__icon`|`react-date-picker__button`|Calendar button and clear button.|
